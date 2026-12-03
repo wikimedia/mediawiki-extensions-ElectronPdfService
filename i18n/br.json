@@ -1,9 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Gwendal"
+			"Gwendal",
+			"Ar choler"
 		]
 	},
+	"electronpdfservice": "ElectronPdfService",
+	"electronpdfservice-desc": "Ouzhpennañ a ra un daskor PDF diazezet war ar merdeer dre ar servij Electron PDF",
+	"electronpdfservice-special-page-headline": "Enkargañ evel PDF",
+	"electronpdfservice-download-label": "Enkargañ evel PDF",
 	"electronpdfservice-download-button": "Pellgargañ",
-	"electronpdfservice-sidebar-portlet-print-text": "Pellgargañ e PDF"
+	"electronpdfservice-sidebar-portlet-heading": "Moullañ/ezporzhiañ",
+	"electronpdfservice-sidebar-portlet-print-text": "Pellgargañ e PDF",
+	"electronpdfservice-invalid-page-title": "Pajenn diwiriek",
+	"electronpdfservice-invalid-page-text": "Diwiriek eo ar bajenn a zo bet spisaet"
 }
