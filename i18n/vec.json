@@ -1,10 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
+	"electronpdfservice": "ElectronPdfService",
+	"electronpdfservice-desc": "Xonta el suporto par ła generasion de PDF tramite browser co'l servisio Electron PDF",
 	"electronpdfservice-special-page-headline": "Descarga in forma PDF",
 	"electronpdfservice-download-label": "Descarga in forma PDF",
-	"electronpdfservice-sidebar-portlet-print-text": "Descarga in forma PDF"
+	"electronpdfservice-download-button": "Descarga",
+	"electronpdfservice-sidebar-portlet-heading": "Stanpa/esporta",
+	"electronpdfservice-sidebar-portlet-print-text": "Descarga in forma PDF",
+	"electronpdfservice-invalid-page-title": "Pàjina mìa vàłida",
+	"electronpdfservice-invalid-page-text": "Ła pàjina specifegada no ła xe vàłida."
 }
