@@ -1,13 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"electronpdfservice": "ElectronPdfService",
+	"electronpdfservice-desc": "Electron PDF سروس راہیں براؤزر مبنی PDF رینڈرنگ مدد شامل کریندا ہے",
 	"electronpdfservice-special-page-headline": "پی ڈی ایف وچ ڈاؤنلوڈ کرو",
 	"electronpdfservice-download-label": "پی ڈی ایف وچ ڈاؤنلوڈ کرو",
 	"electronpdfservice-download-button": "ڈاؤن لوڈ",
 	"electronpdfservice-sidebar-portlet-heading": "چھاپو/ اڳوں تے ٻاہر بھیڄو",
 	"electronpdfservice-sidebar-portlet-print-text": "پی ڈی ایف وچ ڈاؤنلوڈ کرو",
-	"electronpdfservice-invalid-page-title": "غلط ورقہ"
+	"electronpdfservice-invalid-page-title": "غلط ورقہ",
+	"electronpdfservice-invalid-page-text": "مخصوص ورقہ درست کائنی۔"
 }
